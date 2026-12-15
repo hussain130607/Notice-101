@@ -1,0 +1,100 @@
+{
+  "app": {
+    "title": "Notice 101"
+  },
+  "notices": {
+    "title": "Notices",
+    "markAllRead": "Mark all read",
+    "searchHint": "Search notices",
+    "clearSearch": "Clear search",
+    "new": "New",
+    "unreadBadgeA11y": "{} unread notices",
+    "progress": "{read} of {total} read",
+    "allRead": "Everything read",
+    "settings": "Settings"
+  },
+  "filters": {
+    "all": "All",
+    "unread": "Unread"
+  },
+  "category": {
+    "classes": "Classes",
+    "exams": "Exams",
+    "general": "General",
+    "events": "Events",
+    "other": "Other"
+  },
+  "card": {
+    "unreadA11y": "Unread",
+    "readA11y": "Read",
+    "markUnread": "Mark as unread",
+    "markRead": "Mark as read",
+    "tapToOpen": "Double tap to open",
+    "tapToClose": "Double tap to close",
+    "attachment": "Attachment"
+  },
+  "swipe": {
+    "read": "Mark read",
+    "unread": "Mark unread"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{} min ago",
+    "hoursAgo": "{} h ago",
+    "yesterday": "Yesterday"
+  },
+  "empty": {
+    "title": "No notices yet",
+    "message": "New notices from your school show up here"
+  },
+  "caughtUp": {
+    "title": "You're all caught up",
+    "message": "No unread notices right now. Nice work!",
+    "showAll": "Show all notices"
+  },
+  "noResults": {
+    "title": "No matching notices",
+    "message": "Try another word or clear the filters.",
+    "clear": "Clear filters"
+  },
+  "error": {
+    "title": "Couldn't load notices",
+    "message": "Check your connection and try again.",
+    "retry": "Retry"
+  },
+  "snack": {
+    "markReadFailed": "Couldn't mark as read",
+    "markUnreadFailed": "Couldn't mark as unread",
+    "markAllFailed": "Couldn't mark all as read",
+    "refreshFailed": "Couldn't refresh. Showing the last notices.",
+    "retry": "Retry",
+    "undo": "Undo",
+    "markedRead": "Marked as read",
+    "markedUnread": "Marked as unread",
+    "allMarked": "All notices marked as read",
+    "linkFailed": "Couldn't open the link"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "themeSystem": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "langEn": "English",
+    "langBn": "বাংলা"
+  },
+  "debug": {
+    "title": "Demo controls",
+    "subtitle": "Make the next request fail once to see the error state and the rollback.",
+    "failNextLoad": "Fail next load",
+    "failNextSave": "Fail next save",
+    "empty": "Empty API response",
+    "offline": "Simulate offline",
+    "realNetwork": "Check real internet before each call",
+    "latency": "Mock API delay",
+    "seconds": "{} s",
+    "reset": "Reset demo data",
+    "resetDone": "Demo data reset"
+  }
+}

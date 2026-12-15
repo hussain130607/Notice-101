@@ -1,0 +1,26 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+  language:
+    strict-raw-types: true
+  errors:
+    invalid_annotation_target: ignore # @JsonKey on freezed factory params
+
+linter:
+  rules:
+    - prefer_single_quotes
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - prefer_final_locals
+    - avoid_print
+    - unawaited_futures
+    - directives_ordering
+    - sort_child_properties_last
+    - use_super_parameters

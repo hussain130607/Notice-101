@@ -1,0 +1,129 @@
+{
+  "server_time": "2026-12-16T12:00:00+06:00",
+  "notices": [
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত হয়েছে",
+      "body_en": "The routine for the half-yearly model tests is out. Download it and plan your revision week by week.",
+      "body_bn": "অর্ধবার্ষিক মডেল টেস্টের রুটিন প্রকাশিত হয়েছে। রুটিনটি ডাউনলোড করে সপ্তাহভিত্তিক রিভিশনের পরিকল্পনা করুন।",
+      "published_at": "2026-12-16T10:00:00+06:00",
+      "is_read": false,
+      "link": "https://example.com/files/exam-routine.pdf"
+    },
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "2026-12-16T09:45:00+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যুক্ত হয়েছে",
+      "body_en": "A live Physics class on vectors has been added for Friday at 8 PM. Join from the Live tab.",
+      "body_bn": "শুক্রবার রাত ৮টায় ভেক্টর বিষয়ে একটি লাইভ পদার্থবিজ্ঞান ক্লাস যুক্ত হয়েছে। লাইভ ট্যাব থেকে যোগ দিন।",
+      "published_at": "2026-12-15T18:30:00+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "2026-12-15T16:00:01+06:00",
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "events",
+      "title_en": "Science olympiad registration open",
+      "title_bn": "বিজ্ঞান অলিম্পিয়াডের নিবন্ধন শুরু",
+      "body_en": "Registration for the school science olympiad is open until 25 December. Seats are limited.",
+      "body_bn": "স্কুল বিজ্ঞান অলিম্পিয়াডের নিবন্ধন ২৫ ডিসেম্বর পর্যন্ত চলবে। আসন সংখ্যা সীমিত।",
+      "published_at": "2026-12-14T13:00:00+06:00",
+      "is_read": false,
+      "link": "https://example.com/olympiad/register"
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "2026-12-14T11:59:59+06:00",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "2026-12-13T19:00:00+06:00",
+      "is_read": true,
+      "link": "https://example.com/recordings/english-class"
+    },
+    {
+      "id": "n_010",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "ফি পরিশোধের অনুস্মারক",
+      "body_en": "Please clear this month's course fee by the 20th to keep uninterrupted access.",
+      "body_bn": "নিরবচ্ছিন্ন অ্যাক্সেস বজায় রাখতে ২০ তারিখের মধ্যে এ মাসের কোর্স ফি পরিশোধ করুন।",
+      "published_at": "2026-12-13T10:00:00+06:00",
+      "is_read": true
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "2026-12-12T17:30:00+06:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Model Test 1 results published",
+      "title_bn": "মডেল টেস্ট ১-এর ফলাফল প্রকাশিত",
+      "body_en": "Results and answer explanations for Model Test 1 are now available. Review your weak topics before Model Test 2.",
+      "body_bn": "মডেল টেস্ট ১-এর ফলাফল ও উত্তরের ব্যাখ্যা এখন পাওয়া যাচ্ছে। মডেল টেস্ট ২-এর আগে দুর্বল অধ্যায়গুলো ঝালিয়ে নিন।",
+      "published_at": "2026-12-12T12:00:00+06:00",
+      "is_read": false,
+      "link": "https://example.com/results/model-test-1"
+    },
+    {
+      "id": "n_011",
+      "category": "classes",
+      "title_en": "Winter break study planner",
+      "title_bn": "শীতকালীন ছুটির পড়ার পরিকল্পনা",
+      "body_en": "A day-by-day planner for the winter break has been added to your course materials.",
+      "body_bn": "শীতকালীন ছুটির জন্য দিনভিত্তিক একটি পড়ার পরিকল্পনা আপনার কোর্স ম্যাটেরিয়ালে যুক্ত করা হয়েছে।",
+      "published_at": "2026-12-11T10:00:00+06:00",
+      "is_read": true
+    },
+    {
+      "id": "n_012",
+      "category": "events",
+      "title_en": "Weekend doubt-solving session",
+      "title_bn": "সাপ্তাহিক প্রশ্নোত্তর সেশন",
+      "body_en": "Bring your questions to the open doubt-solving session this Saturday at 3 PM.",
+      "body_bn": "এই শনিবার বিকাল ৩টায় উন্মুক্ত প্রশ্নোত্তর সেশনে আপনার প্রশ্ন নিয়ে আসুন।",
+      "published_at": "2026-12-07T15:00:00+06:00",
+      "is_read": false
+    }
+  ]
+}
