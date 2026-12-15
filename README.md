@@ -8,6 +8,8 @@ A single-screen notice board for students, in English and Bangla. Unread notices
 
 Built as the take-home assessment for the **Junior Product Engineer (Flutter)** role at 10 Minute School.
 
+**Try it on Android:** download the APK from the [latest release](https://github.com/hussain130607/Notice-101/releases/latest).
+
 ## Screenshots
 
 | Notices | Opened in place | Save failed | Loading | Empty | Error |
@@ -63,7 +65,7 @@ Generated files (`*.g.dart`, `*.freezed.dart`) are committed. After changing a m
 dart run build_runner build
 ```
 
-A release APK is built by CI on every push and can be downloaded from the **Actions** tab (artifact `notice-101-apk`).
+Ready-to-install APKs are attached to each [release](https://github.com/hussain130607/Notice-101/releases). CI also builds a release APK on every push (artifact `notice-101-apk` in the **Actions** tab).
 
 ## Trying each state
 
